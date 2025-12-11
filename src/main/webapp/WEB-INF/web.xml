@@ -1,0 +1,11 @@
+<web-app>
+    <servlet>
+        <servlet-name>ValidarCodigoServlet</servlet-name>
+        <servlet-class>com.miapp.servlets.ValidarCodigoServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ValidarCodigoServlet</servlet-name>
+        <url-pattern>/validar</url-pattern>
+    </servlet-mapping>
+</web-app>
